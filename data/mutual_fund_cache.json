@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-09T10:23:55.625102+09:00",
+  "generated_at": "2026-12-10T14:51:15.126347+09:00",
   "funds": {
     "89311199": {
       "product_name": "SBI・V・S&P500インデックス・ファンド",
-      "price": 39075.0,
-      "base_date": "2026-12-08",
-      "previous_change": -482.0,
-      "previous_change_pct": -1.218494830244963,
-      "ttm_distribution": 0.0,
-      "forecast_distribution": 0.0,
-      "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
-      "source": "official_or_provider",
-      "fetched_at": "2026-12-09T10:23:55.625102+09:00"
-    },
-    "9I312249": {
-      "product_name": "楽天・シュワブ・高配当株式・米国ファンド（四半期決算型）",
-      "price": 14211.0,
-      "base_date": "2026-12-08",
-      "previous_change": -133.0,
-      "previous_change_pct": -0.9272169548243168,
-      "ttm_distribution": 370.0,
-      "forecast_distribution": 380.0,
-      "forecast_source": "直近分配金×4回/年（推計・1万口当たり）",
-      "source": "official_or_provider",
-      "fetched_at": "2026-12-09T10:23:55.625102+09:00"
-    },
-    "03311187": {
-      "product_name": "eMAXIS Slim 米国株式（S&P500）",
-      "price": 43293.0,
-      "base_date": "2026-12-07",
-      "previous_change": -676.0,
-      "previous_change_pct": -1.5374468375446337,
+      "price": 39393.0,
+      "base_date": "2026-12-09",
+      "previous_change": 318.0,
+      "previous_change_pct": 0.8138195777351248,
       "ttm_distribution": 0.0,
       "forecast_distribution": 0.0,
       "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-08T13:32:17.539989+09:00"
+      "fetched_at": "2026-12-10T14:51:15.126347+09:00"
+    },
+    "9I312249": {
+      "product_name": "楽天・シュワブ・高配当株式・米国ファンド（四半期決算型）",
+      "price": 14303.0,
+      "base_date": "2026-12-09",
+      "previous_change": 92.0,
+      "previous_change_pct": 0.6473858278798114,
+      "ttm_distribution": 370.0,
+      "forecast_distribution": 380.0,
+      "forecast_source": "直近分配金×4回/年（推計・1万口当たり）",
+      "source": "yahoo_finance",
+      "fetched_at": "2026-12-10T14:51:15.126347+09:00"
+    },
+    "03311187": {
+      "product_name": "eMAXIS Slim 米国株式（S&P500）",
+      "price": 43104.0,
+      "base_date": "2026-12-09",
+      "previous_change": 359.0,
+      "previous_change_pct": 0.8398643116153937,
+      "ttm_distribution": 0.0,
+      "forecast_distribution": 0.0,
+      "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
+      "source": "yahoo_finance",
+      "fetched_at": "2026-12-10T14:51:15.126347+09:00"
     }
   }
 }
