@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-11T16:43:52.421506+09:00",
+  "generated_at": "2026-12-12T16:47:04.381984+09:00",
   "funds": {
     "89311199": {
       "product_name": "SBI・V・S&P500インデックス・ファンド",
-      "price": 39454.0,
-      "base_date": "2026-12-10",
-      "previous_change": 61.0,
-      "previous_change_pct": 0.15484984641941463,
+      "price": 38407.0,
+      "base_date": "2026-12-11",
+      "previous_change": -1047.0,
+      "previous_change_pct": -2.6537233233639173,
       "ttm_distribution": 0.0,
       "forecast_distribution": 0.0,
       "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-11T16:43:52.421506+09:00"
+      "fetched_at": "2026-12-12T16:47:04.381984+09:00"
     },
     "9I312249": {
       "product_name": "楽天・シュワブ・高配当株式・米国ファンド（四半期決算型）",
-      "price": 14265.0,
-      "base_date": "2026-12-10",
-      "previous_change": -38.0,
-      "previous_change_pct": -0.2656785289799343,
+      "price": 13963.0,
+      "base_date": "2026-12-11",
+      "previous_change": -302.0,
+      "previous_change_pct": -2.1170697511391516,
       "ttm_distribution": 370.0,
       "forecast_distribution": 380.0,
       "forecast_source": "直近分配金×4回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-11T16:43:52.421506+09:00"
+      "fetched_at": "2026-12-12T16:47:04.381984+09:00"
     },
     "03311187": {
       "product_name": "eMAXIS Slim 米国株式（S&P500）",
-      "price": 43164.0,
-      "base_date": "2026-12-10",
-      "previous_change": 60.0,
-      "previous_change_pct": 0.13919821826280623,
+      "price": 42015.0,
+      "base_date": "2026-12-11",
+      "previous_change": -1149.0,
+      "previous_change_pct": -2.661940505977203,
       "ttm_distribution": 0.0,
       "forecast_distribution": 0.0,
       "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-11T16:43:52.421506+09:00"
+      "fetched_at": "2026-12-12T16:47:04.381984+09:00"
     }
   }
 }
