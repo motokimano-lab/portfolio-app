@@ -995,6 +995,7 @@ else:
     preset = st.radio(
         "分析期間",
         ["1D", "1W", "1M", "3M", "YTD", "1Y", "ALL", "任意"],
+        index=2,  # Default to 1M for rebalancing decisions
         horizontal=True,
         key="attribution_period",
     )
