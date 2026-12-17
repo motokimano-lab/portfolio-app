@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-17T07:43:45.132453+09:00",
+  "generated_at": "2026-12-18T04:52:47.436593+09:00",
   "funds": {
     "89311199": {
       "product_name": "SBI・V・S&P500インデックス・ファンド",
-      "price": 37654.0,
-      "base_date": "2026-12-16",
-      "previous_change": -508.0,
-      "previous_change_pct": -1.3311671296053667,
+      "price": 38112.0,
+      "base_date": "2026-12-17",
+      "previous_change": 458.0,
+      "previous_change_pct": 1.2163382376374356,
       "ttm_distribution": 0.0,
       "forecast_distribution": 0.0,
       "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-17T07:43:45.132453+09:00"
+      "fetched_at": "2026-12-18T04:52:47.436593+09:00"
     },
     "9I312249": {
       "product_name": "楽天・シュワブ・高配当株式・米国ファンド（四半期決算型）",
-      "price": 13454.0,
-      "base_date": "2026-12-16",
-      "previous_change": -252.0,
-      "previous_change_pct": -1.8386108273748722,
+      "price": 13527.0,
+      "base_date": "2026-12-17",
+      "previous_change": 73.0,
+      "previous_change_pct": 0.5425895644418017,
       "ttm_distribution": 370.0,
       "forecast_distribution": 380.0,
       "forecast_source": "直近分配金×4回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-17T07:43:45.132453+09:00"
+      "fetched_at": "2026-12-18T04:52:47.436593+09:00"
     },
     "03311187": {
       "product_name": "eMAXIS Slim 米国株式（S&P500）",
-      "price": 41176.0,
-      "base_date": "2026-12-16",
-      "previous_change": -576.0,
-      "previous_change_pct": -1.3795746311553938,
+      "price": 41719.0,
+      "base_date": "2026-12-17",
+      "previous_change": 543.0,
+      "previous_change_pct": 1.318729356906936,
       "ttm_distribution": 0.0,
       "forecast_distribution": 0.0,
       "forecast_source": "直近分配金×1回/年（推計・1万口当たり）",
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-17T07:43:45.132453+09:00"
+      "fetched_at": "2026-12-18T04:52:47.436593+09:00"
     }
   }
 }
